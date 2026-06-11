@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: supermercado-app
-          image: ${ECR_REGISTRY}/${ECR_REPOSITORY}:${IMAGE_TAG}
+          image: 528801557837.dkr.ecr.us-east-1.amazonaws.com/rent-car${ECR_REGISTRY}/${ECR_REPOSITORY}:${IMAGE_TAG}
           ports:
             - containerPort: 8080
           readinessProbe:
